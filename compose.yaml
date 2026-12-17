@@ -11,8 +11,8 @@ services:
       - "53:53/tcp"
       - "53:53/udp"
       # DHCP server (optional)
-      - "67:67/udp"
-      - "68:68/udp"
+      # - "67:67/udp"
+      # - "68:68/udp"
       # Admin UI, initial setup (3000), and DNS-over-HTTPS
       - "80:80/tcp"
       - "443:443/tcp"
